@@ -1,0 +1,26 @@
+import java.util.Scanner;
+class Employee {
+    String company = "Google";
+    void showCompany() {
+        System.out.println("Company: " + company);
+    }
+}
+class Developer extends Employee {
+    String name;
+    void getData() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter Developer Name: ");
+        name = sc.nextLine();
+    }
+    void showData() {
+        System.out.println("Developer Name: " + name);
+    }
+}
+public class Employeesingleinheritance {
+    public static void main(String[] args) {
+        Developer d = new Developer();
+        d.getData();
+        d.showCompany();   
+        d.showData();
+    }
+}
